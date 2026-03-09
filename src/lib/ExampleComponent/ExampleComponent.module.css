@@ -1,0 +1,18 @@
+.container {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: sans-serif;
+    padding: 24px;
+    text-align: center;
+}
+
+.container h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+.container p {
+    color: #666;
+    margin-bottom: 0;
+}
