@@ -1,0 +1,64 @@
+html {
+  color-scheme: dark;
+}
+
+:root {
+  /* Custom properties */
+}
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  ul,
+  ol {
+    list-style: none;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    outline: none;
+  }
+
+  button {
+    background: none;
+    cursor: pointer;
+  }
+
+  :where(:focus-visible) {
+    outline: 2px solid goldenrod;
+    outline-offset: 2px;
+  }
+}
+
+body {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}

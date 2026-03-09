@@ -1,7 +1,7 @@
-import type {FC} from 'react';
+import type { FC } from "react";
 
-import {ExampleComponent} from '@/lib';
-import './index.css';
+import { ExampleComponent } from "@/lib";
+import "./reset.css";
 
 const App: FC = () => {
     return (
