@@ -1,19 +1,13 @@
-# My React Library
+# React Library Template
 
-Getting started with my new React library.
+For Windows, with react-compiler eslint plugin.
 
 ## Installation
 
 ```bash
-npm install my-react-library
+npx degit LukeAtlas22/react-library-template your-library-name
+cd your-library-name
+pnpm install
 ```
 
-## Usage
 
-```tsx
-import { ExampleComponent } from 'my-react-library';
-
-export default function App() {
-  return <ExampleComponent />;
-}
-```
